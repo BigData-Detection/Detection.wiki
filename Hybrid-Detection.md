@@ -143,6 +143,6 @@ The data in the index was determined to be anomaly several times, and the data v
 
 ### Developer
 
-- Kim Ye-rin ([ggg06224@naver.com](mailto:ggg06224@naver.com))
+- Kim Ye-rin ([ggg06224@naver.com](mailto:k67065411@gmail.com))
 - Kim Ju-Hyun ([kjh99723@gmail.com](mailto:kjh99723@gmail.com))
 - Lee So-Eun ([soun0715@gmail.com](mailto:soun0715@gmail.com))
