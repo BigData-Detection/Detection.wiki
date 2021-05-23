@@ -2,7 +2,7 @@
 
 project from March 2020
 
-by Lee So-eun, Kim Ju-Hyun, Kim Ye-rin
+by Lee So-eun, Kim Joo-Hyun, Kim Ye-rin
 
 ---
 
