@@ -9,6 +9,7 @@ by Lee So-eun, Kim Joo-Hyun, Kim Ye-rin
 ### INDEX
 
 - Purpose
+- Modeling![](https://www.notion.so/Hybrid-Detection-3d9ff0bfb1c64ec89e6bc44f3aeed803#c7f04eb67e3b43ecbb31d4ec2abb35ac)
 - Data Collection
 - Process
 - Result
