@@ -5,7 +5,9 @@
 ![programResult](https://user-images.githubusercontent.com/65495429/121758664-539b0f00-cb5d-11eb-99dc-b7d6e0edd84e.PNG)
 
 ## Our paper
-blahblah
+Anomaly Detection와 Misuse Detection을 활용한 Hybrid Detection <br>
+Hybrid Detection using Anomaly and Misuse Detection 
+> Can see in Document file
  
 ## Award
 Hanbat University Big Data AI Center 2019 Student Big Data Analysis Competition Excellence Award <br>
