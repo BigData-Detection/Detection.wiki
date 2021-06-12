@@ -8,5 +8,5 @@
 blahblah
  
 ## Award
-Hanbat University Big Data AI Center 2019 Student Big Data Analysis Competition Excellence Award
+Hanbat University Big Data AI Center 2019 Student Big Data Analysis Competition Excellence Award <br>
 ![award](https://user-images.githubusercontent.com/65495429/121758985-a5906480-cb5e-11eb-8674-b2e7bb22615f.jpg)
