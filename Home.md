@@ -20,3 +20,6 @@ Hanbat University Big Data AI Center 2019 Student Big Data Analysis Competition 
 | Kim joo-hyun(김주현)  | kjh99723@gmail.com         | 2020.03 ~ 2021.06          |
 | Yi So-eun(이소은)     | soun0715@gmail.com         | 2020.03 ~ 2021.06          |
 | Bae Seong-Jae(배성재  | bsj940528@gmail.com        | 2021.03 ~ 2021.06          |
+
+## Presentation Link
+https://youtu.be/yGF5APSD2r0
